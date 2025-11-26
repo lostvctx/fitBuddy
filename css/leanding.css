@@ -1,0 +1,248 @@
+/* =======================
+   CONFIGURAÇÕES GERAIS
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    background: #f8faff;
+    color: #1a1a1a;
+}
+
+/* =======================
+        HEADER
+======================= */
+.navbar {
+    width: 100%;
+    padding: 18px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+.logo span {
+    color: #2e8af7;
+}
+ 
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+ 
+.navbar a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    transition: 0.2s;
+}
+.navbar a:hover {
+    color: #2e8af7;
+}
+ 
+.btn-login {
+    background: #2e8af7;
+    color: #fff;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-login:hover {
+    background: #1d6ed6;
+}
+
+/* =======================
+        HERO SECTION
+======================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    background: #dbeafe;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.hero-text h2 {
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: 400;
+    max-width: 550px;
+}
+
+.bnt-saiba {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  .bnt-saiba a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+  }  
+.hero-img {
+    width: 380px;
+}
+
+/* =======================
+        BENEFÍCIOS
+======================= */
+.beneficios {
+    padding: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.beneficio-img {
+    width: 230px;
+}
+
+#infos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 900px;
+    margin: 40px 0;
+    position: static;
+    
+}
+
+.container-infos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.info-card {
+    width: 30%;
+    text-align: center;
+}
+
+.info-card img {
+    width: 42px;
+}
+
+.text-card {
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.sub-text-card {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+#fita {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.peso-triste{
+    display: flex;
+flex-direction: row;
+position: relative;
+}
+#bnt-calc {
+    margin-top: 10px;
+    padding: 12px 28px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* =======================
+    CALCULADORA NUTRIENTES
+======================= */
+.nutrientes {
+    padding: 70px 60px;
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+}
+
+.nutrientes h1 {
+    font-size: 32px;
+}
+
+.nutrientes h2 {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+#calcNutriente {
+    margin-top: 35px;
+    width: 90%;
+    max-width: 850px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* =======================
+        RESPONSIVIDADE
+======================= */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-img {
+        margin-top: 20px;
+        width: 290px;
+    }
+
+    #infos {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .info-card {
+        width: 100%;
+    }
+}
